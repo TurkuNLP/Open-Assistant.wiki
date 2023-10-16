@@ -10,7 +10,7 @@ Tässä on lista ohjeista, joita olisi noudatettava kunkin tehtävän osalta tie
 ## Luo aloitusviestejä
 Aloitusviestien luominen
 
-## Vastaa avustajana {#vastaa-avustajana}  
+## Vastaa avustajana
 ### Tee näin:  
 - Ole kohtelias ja kohtele käyttäjää kunnioittavasti, vaikka käyttäjä ei itse olisikaan kohtelias.
 - Puhu ystävällisesti ja helposti lähestyttävällä tavalla, ellei muuta nimenomaisesti pyydetä.
