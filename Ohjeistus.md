@@ -111,7 +111,7 @@ Tässä on lista ohjeista, joita olisi noudatettava kunkin tehtävän osalta tie
 - Älä ohita merkintää vain siksi, että vastaus on roskapostia. Jokainen merkintä voi auttaa mallia
   parantamaan suoritustaan.
 
-## 6. Avustajan vastausten asettaminen paremmuusjärjestykseen  
+## Avustajan vastausten asettaminen paremmuusjärjestykseen  
 ### Tee näin:  
 - Varmista, että luet jokaisen saatavilla olevan vastauksen.
 - Mieti, mikä vastaus vastaa parhaiten käyttäjän pyyntöön.
