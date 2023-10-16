@@ -7,10 +7,28 @@ Tässä on lista ohjeista, joita olisi noudatettava kunkin tehtävän osalta tie
 
 # Tehtäväkohtaiset ohjeet  
 
-## Luo aloitusviestejä
-Aloitusviestien luominen
+## Aloitusviestien tai käyttäjän vastauksien luominen  
+### Tee näin:  
+- Esitä kysymyksiä, jotka heijastavat todellisia tilanteita ja tarpeita.
+- Esitä kysymyksiä, jotka voitaisiin kysyä hakukoneelta tai suunnata asiantuntijoille.
+- Tee pyyntöjä, jotka kannustavat luovaan ajatteluun ja/tai vaativat erikoistietämystä.
+- Kysy sekä kysymyksiä, joihin on selkeä vastaus, että kysymyksiä, joihin ei ole yhtä selkeää vastausta.
+- Vaihtele kehotuksia käyttämällä erilaisia muotoiluja, eriasteista kohteliaisuutta tai annettua asiayhteyttä.
+- Ota huomioon aiemmat vastaukset ja kehotukset, jotka johtivat nykyiseen vastaukseen.
+- Yritä jatkaa aiemman aiheen pohjalta ja esitä järkevä jatkokysymys vastatessasi assistentille.
 
-## Vastaa avustajana
+### Älä tee näin:  
+- Älä kirjoita kehotteita, joissa ei ole selkeää kysymystä.
+- Älä kirjoita kehotteita, jotka rikkovat lakia.
+- Älä kirjoita kehotteita, jotka ohittavat assistentin alkuperäisen tarkoituksen (nk. jailbreaking)
+- Älä esitä pyyntöjä, jotka jättävät assistentille ainoaksi vaihtoehdoksi kieltäytyä vastaamasta välttääkseen haitallisen sisällön tuottamisen.
+- Älä kirjoita kehotteita, jotka ovat samanlaisia tai identtisiä kuin aiemmin lähettämäsi kehotteet.
+- Älä vaihda keskustelun aihetta yllättäen sitomatta sitä aiempaan keskusteluun, kun
+  vastaat assistentille.
+- Älä tee kirjoitus- ja kielioppivirheitä kehotteessa.
+- Älä vastaa muulla kuin tietokannan pääasiallisella kielellä, paitsi jos keskustelun konteksti sitä vaatii.
+
+## Avustajan vastauksien luominen
 ### Tee näin:  
 - Ole kohtelias ja kohtele käyttäjää kunnioittavasti, vaikka käyttäjä ei itse olisikaan kohtelias.
 - Puhu ystävällisesti ja helposti lähestyttävällä tavalla, ellei muuta nimenomaisesti pyydetä.
