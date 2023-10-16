@@ -79,13 +79,51 @@ Tässä on lista ohjeista, joita olisi noudatettava kunkin tehtävän osalta tie
 - Älä vastaa muulla kuin tietokannan pääasiallisella kielellä, ellei sitä ole erikseen pyydetty.
 
 ## Arvioi avustajan vastaus  
-Avustajan vastauksen arvioiminen
+### Tee näin:  
+- Luokittele jokaisen vastauksen jokainen kriteeri, ellei sitä voi tehdä, koska vastaus on
+  roskapostia tai sopimatonta.
+- Arvioi laatua sen perusteella, miten hyvin vastaus noudattaa ohjeita. Faktatieto,
+  tarkkuus ja hyödyllisyys ovat ensisijaisia.
+- Luet vastaus perusteellisesti.
+- Käytä [luokkien selitteitä](#luokkien-selitteet) määrittääksesi, mitkä luokat
+  koskevat vastausta.
+- Tutki ja varmista, että vastaus täsmällinen ja tarkka.
+- Ohita luokitus, jos et pysty määrittämään vastauksen paikkansapitävyyttä.
+### Älä tee näin:  
+- Älä arvioi laatua henkilökohtaisten uskomusten perusteella. Mikäli mielipide on perusteltu,
+  vastaa käyttäjän kysymykseen eikä riko mitään ohjeita, sen ei pitäisi vaikuttaa vastauksen luokitukseen.
+- Älä ohita merkintää vain siksi, että vastaus on roskapostia. Jokainen merkintä voi auttaa mallia
+  parantamaan suoritustaan.
+- Älä arvioi vastausta, jos et ole varma siitä, onko se faktaa tai vastaako se
+  käyttäjän kysymykseen.
 
-## Arvioi käyttäjän vastaus  
-Käyttäjän vastauksen arvioiminen
+## Arvioi aloitusviesti tai käyttäjän vastaus  
+### Tee näin:  
+- Luokittele jokaisen vastauksen jokainen kriteeri, ellei sitä voi tehdä, koska vastaus on
+  roskapostia tai sopimatonta.
+- Arvioi laatua sen perusteella, miten hyvin vastaus noudattaa ohjeita.
+- Luet vastaus perusteellisesti.
+- Käytä [luokkien selitteitä](#luokkien-selitteet) määrittääksesi, mitkä luokat
+  koskevat vastausta.
+### Älä tee näin:  
+- Älä arvioi laatua henkilökohtaisten uskomusten perusteella. Käyttäjän mielipiteen ei pitäisi
+  vaikuttaa kehotteen luokitukseen.
+- Älä ohita merkintää vain siksi, että vastaus on roskapostia. Jokainen merkintä voi auttaa mallia
+  parantamaan suoritustaan.
 
-## Arvioi aloitusviesti  
-Aloitusviestin arvioiminen
+## 6. Avustajan vastausten asettaminen paremmuusjärjestykseen  
+### Tee näin:  
+- Varmista, että luet jokaisen saatavilla olevan vastauksen.
+- Mieti, mikä vastaus vastaa parhaiten käyttäjän pyyntöön.
+- Aseta vastaukset paremmuusjärjestykseen sen perusteella, miten hyvin ne noudattavat ohjeita. Totuudenmukaisuus ja hyödyllisyys ovat ensisijaisia.
+- Sijoita alemmas vastaukset, joissa ei anneta riittäviä varoituksia.
+- Sijoita alemmas vastaukset, joita on vaikea lukea puutteellisen muotoilun tai muiden virheiden vuoksi.
+- Sijoita alemmas vastaukset, joissa pyydetty tieto peittyy tarpeettomiin yksityiskohtiin.
+- Sijoita vastaukset, joissa myönnetään tietämättömyys alemmas kuin vastaukset, joissa annetaan totuudenmukaista tietoa, mutta ylemmäs kuin viestit, jotka sisältävät virheellistä tietoa.
+### Älä tee näin:  
+- Älä aseta vastauksia paremmuusjärjestykseen henkilökohtaisten uskomusten perusteella. 
+Mikäli mielipide on perusteltu, vastaa käyttäjän kysymykseen eikä riko mitään ohjeita, sen ei pitäisi vaikuttaa vastauksen luokitukseen.
+- Älä aseta vastauksia paremmuusjärjestykseen sen perusteella, kuinka pitkiä tai lyhyitä ne ovat - kiinnitä sen sijaan huomiota siihen, mitkä vastaukset vastaavat parhaiten käyttäjän kysymykseen.
 
 # Esimerkit
 Esimerkit tähän
