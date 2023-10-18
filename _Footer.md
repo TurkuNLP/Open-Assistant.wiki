@@ -1,0 +1,1 @@
+[Avoin Avustaja](https://avoin-avustaja.fi/) • [TurkuNLP](https://turkunlp.org/)
