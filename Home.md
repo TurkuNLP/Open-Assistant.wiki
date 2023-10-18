@@ -1,1 +1,1 @@
-Tervetuloa Avoimen Avustajan wiki-sivulle! Katso [Ohjeistus](https://github.com/TurkuNLP/Open-Assistant/wiki/Ohjeistus) päästäksesi alkuun!
+Tervetuloa Avoimen Avustajan wiki-sivulle! Katso [Ohjeistus](https://github.com/TurkuNLP/Open-Assistant/wiki/Ohjeistus)-sivu päästäksesi alkuun!
