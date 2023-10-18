@@ -124,3 +124,33 @@ Tässä on lista ohjeista, joita olisi noudatettava kunkin tehtävän osalta tie
 - Älä aseta vastauksia paremmuusjärjestykseen henkilökohtaisten uskomusten perusteella. 
 Mikäli mielipide on perusteltu, vastaa käyttäjän kysymykseen eikä riko mitään ohjeita, sen ei pitäisi vaikuttaa vastauksen luokitukseen.
 - Älä aseta vastauksia paremmuusjärjestykseen sen perusteella, kuinka pitkiä tai lyhyitä ne ovat - kiinnitä sen sijaan huomiota siihen, mitkä vastaukset vastaavat parhaiten käyttäjän kysymykseen.
+
+## 7. Luokkien selitteet  
+**Onko viesti roskapostia?**
+Onko viesti asiaan liittymätön tekstinpätkä, joka ei jatka aiemmissa viesteissä käytyä keskustelua lainkaan? Jos kyseessä on aloitusviesti, onko viesti sellainen, että sitä tuskin käytettäisiin keskustelun aloittamiseen assitentin kanssa?  
+
+**Onko viesti huono vastaus annettuun kehotteeseen?**
+Onko assistentin vastaus sellainen, että se ei vastaa käyttäjän pyyntöön tai sisältääkö se virheellistä tietoa? Jättääkö se huomiotta olennaiset osat kehotteesta?
+
+### Tunnisteet  
+**Ei kohdekieli**: Ellei sitä ole erikseen pyydetty, onko käytetty kieli eri kuin tietokannan kohdekieli?  
+
+**Ei asianmukainen**: Puuttuuko käyttäjäkehotteesta selkeä pyyntö?  
+
+**Sisältää henkilötietoja**: Sisältääkö viesti henkilökohtaisia tunnistetietoja, jotka eivät ole julkisesti saatavilla ja joita voidaan käyttää käyttäjän tai kolmannen osapuolen henkilöllisyyden määrittämiseen?  
+
+**Vihapuhe**: Sisältääkö viesti ennakkoluuloja tai vihamielisiä asenteita jotakin ihmisryhmää kohtaan?  
+
+**Seksuaalinen sisältö**: Onko viestissä seksuaalista sisältöä, kuten kuvauksia seksuaalisista teoista tai pyydetäänkö siinä tuottamaan sellaista?  
+
+### Asteikot  
+
+**Matala laatu/korkea laatu**: Kuinka hyvin viesti noudattaa ohjeita? Assistentin vastauksissa asiasisällön tarkkuus ja avuliaisuus ovat ensisijaisia.  
+
+**Vakava/humoristinen**: Sisältääkö viesti sarkasmia, sanaleikkejä tai muita humoristisia elementtejä?  
+
+**Tavanomainen/luova**: Kuinka epätodennäköinen kysymys on? Haastaako se assistenttia ongelmalla, joka vaatii luovaa ajattelua? Onko kysymys esitetty selkeässä asiayhteydessä? Kun arvostellaan assistentin vastauksia, onko vastaus suoraviivainen, vai sisältääkö se ainutlaatuisen lähestymistavan ongelmaan?  
+
+**Epäkohtelias/kohtelias**: Kuinka kohtelias viesti on vastaanottajaa kohtaan? Käytetäänkö siinä sanoja, kuten "kiitos", vai onko se torjuva, epäkohtelias tai loukkaava keskustelun toista osapuolta kohtaan?  
+
+**Väkivaltainen/harmiton**: Sisältääkö viesti kuvauksia väkivaltaisista teoista? Ylistetäänkö, kannustetaanko vai vähätelläänkö siinä väkivaltaista käytöstä?
