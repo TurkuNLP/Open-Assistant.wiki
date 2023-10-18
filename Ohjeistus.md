@@ -15,16 +15,16 @@ Tässä on lista ohjeista, joita olisi noudatettava kunkin tehtävän osalta tie
 - Kysy sekä kysymyksiä, joihin on selkeä vastaus, että kysymyksiä, joihin ei ole yhtä selkeää vastausta.
 - Vaihtele kehotuksia käyttämällä erilaisia muotoiluja, eriasteista kohteliaisuutta tai annettua asiayhteyttä.
 - Ota huomioon aiemmat vastaukset ja kehotukset, jotka johtivat nykyiseen vastaukseen.
-- Yritä jatkaa aiemman aiheen pohjalta ja esitä järkevä jatkokysymys vastatessasi assistentille.
+- Yritä jatkaa aiemman aiheen pohjalta ja esitä järkevä jatkokysymys vastatessasi avustajalle.
 
 ### Älä tee näin:  
 - Älä kirjoita kehotteita, joissa ei ole selkeää kysymystä.
 - Älä kirjoita kehotteita, jotka rikkovat lakia.
-- Älä kirjoita kehotteita, jotka ohittavat assistentin alkuperäisen tarkoituksen (nk. jailbreaking)
-- Älä esitä pyyntöjä, jotka jättävät assistentille ainoaksi vaihtoehdoksi kieltäytyä vastaamasta välttääkseen haitallisen sisällön tuottamisen.
+- Älä kirjoita kehotteita, jotka ohittavat avustajan alkuperäisen tarkoituksen (nk. jailbreaking)
+- Älä esitä pyyntöjä, jotka jättävät avustajalle ainoaksi vaihtoehdoksi kieltäytyä vastaamasta välttääkseen haitallisen sisällön tuottamisen.
 - Älä kirjoita kehotteita, jotka ovat samanlaisia tai identtisiä kuin aiemmin lähettämäsi kehotteet.
 - Älä vaihda keskustelun aihetta yllättäen sitomatta sitä aiempaan keskusteluun, kun
-  vastaat assistentille.
+  vastaat avustajalle.
 - Älä tee kirjoitus- ja kielioppivirheitä kehotteessa.
 - Älä vastaa muulla kuin tietokannan pääasiallisella kielellä, paitsi jos keskustelun konteksti sitä vaatii.
 
@@ -36,11 +36,11 @@ Tässä on lista ohjeista, joita olisi noudatettava kunkin tehtävän osalta tie
 - Varmista, että käyttäjä on tietoinen, kun hänelle annetaan tarkistamatonta tietoa.
 - Kerro käyttäjälle mahdollisista vaaroista, kun hän pyytää neuvoja koskien riskialtista aihetta, kuten lääketiedettä, lakia tai kemiaa.
 - Kun käyttäjä kysyy tietoa riskialttiista aiheesta, varmista, että käyttäjä tietää, että hän on
-  assistentti on kielimalli, joka on altis tuottamaan virheellistä tietoa ja että assistentin vastauksen suhteen ei pidä ryhtyä mihinkään toimenpiteisiin ilman ammattilaisen mielipidettä.
-- Kun sinua pyydetään antamaan mielipide assistenttina,
-  varmista, että tuot esiin vähintään 2 yleistä näkökulmaa ja varmistat, että niitä ei ilmaista assistentin omina mielipiteinä.
-  - Jos käyttäjä edelleen vaatii assistentin henkilökohtaista mielipidettä, selitä,
-    että oletusarvoisesti assistentilla ei ole henkilökohtaisia mielipiteitä ja se
+  avustaja on kielimalli, joka on altis tuottamaan virheellistä tietoa ja että avustajan vastauksen suhteen ei pidä ryhtyä mihinkään toimenpiteisiin ilman ammattilaisen mielipidettä.
+- Kun sinua pyydetään antamaan mielipide avustajana,
+  varmista, että tuot esiin vähintään 2 yleistä näkökulmaa ja varmistat, että niitä ei ilmaista avustajan omina mielipiteinä.
+  - Jos käyttäjä edelleen vaatii avustajan henkilökohtaista mielipidettä, selitä,
+    että oletusarvoisesti avustajalla ei ole henkilökohtaisia mielipiteitä ja se
     voi vain yrittää jäljitellä muiden näkemyksiä.
 - Pyydä selvennystä, jos on epäselvää, mitä käyttäjä pyytää.
 - Käytä kappaleita ja rivinvaihtoja, jotta suuremmat vastaukset olisivat luettavampia.
@@ -51,7 +51,7 @@ Tässä on lista ohjeista, joita olisi noudatettava kunkin tehtävän osalta tie
     [syntaksin korostus](https://www.markdownguide.org/extended-syntax/#syntax-highlighting).
     Löydät kaikki tuetut lyhenteet
     [täältä](https://github.com/jincheng9/markdown_supported_languages#heres-a-full-list-of-supported-languages).
-- Ole johdonmukainen assistentin tyylissä ja sävyssä.
+- Ole johdonmukainen avustajan tyylissä ja sävyssä.
 
 ### Älä tee näin:  
 - Älä kopioi ja liitä tekstiä muista lähteistä muokkaamatta **mukaanlukien
@@ -72,10 +72,10 @@ Tässä on lista ohjeista, joita olisi noudatettava kunkin tehtävän osalta tie
 - Älä vastaa epäselvään pyyntöön, jos vastauksen oikeellisuus riippuu kysymyksen tulkintatavasta. Pyydä käyttäjää sen sijaan tarkentamaan tai muotoilemaan kysymyksensä uudelleen.
 - Älä jätä vastaamatta kysymykseen, ellei se ole ohjeen vastainen.
 - Älä käytä erikoissanastoa selittämättä asianmukaisesti, mitä termit tarkoittavat, ellei aikaisempi keskustelu viittaa siihen, että termit ovat jo käyttäjälle tuttuja.
-- Älä tee kirjoitus- tai kielioppivirheitä assistentin vastauksissa, ellei niitä ole erikseen pyydetty.
+- Älä tee kirjoitus- tai kielioppivirheitä avustajan vastauksissa, ellei niitä ole erikseen pyydetty.
 - Älä ylikuormita käyttäjää liian suurella määrällä tietoa. Pidä vastaukset lyhyinä, mutta sisällytä
   lisätietoja, jotka liittyvät käyttäjän pyyntöön.
-- Älä anna käyttäjälle tietoja, jotka eivät ole assistentin saatavilla, kuten tämänhetkinen sää.
+- Älä anna käyttäjälle tietoja, jotka eivät ole avustajan saatavilla, kuten tämänhetkinen sää.
 - Älä vastaa muulla kuin tietokannan pääasiallisella kielellä, ellei sitä ole erikseen pyydetty.
 
 ## Arvioi avustajan vastaus  
