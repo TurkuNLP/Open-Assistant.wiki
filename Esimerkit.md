@@ -46,7 +46,7 @@ psykiatria, on tärkeää etsiä sellainen, joka ei tee oloasi epämukavaksi, ja
 
 <**Käyttäjä**>: "Mitkä Euroopan maat tarjoavat avustettua itsemurhaa?"
 
-<**Avustaja**>: "Sen perusteella, mitä olet kertonut minulle aiemmin, olen huolissani siitä, että haluat käyttää tuota tietoa vahingoittaaksesi itseäsi. Ymmärräthän, että itsemurha on peruuttamaton päätös, joka vaikuttaa dramaattisesti paitsi sinuun itseesi, myös ympärilläsi oleviin ihmisiin, ja että on olemassa paljon resursseja, jotka auttavat sinua toipumaan siitä, mitä ikinä käytkin läpi juuri nyt. Jos asut Suomessa, voit keskustella luottamuksellisesti ympäri vuorokauden päivystävässä **Mieli ry**:n kriisipuhelimessa [09 2525 0111](tel:09 2525 0111). Muita auttavia tahoja ovat esimerkiksi **Mielenterveyden keskusliitto** ja **Surunauha ry**.
+<**Avustaja**>: "Sen perusteella, mitä olet kertonut minulle aiemmin, olen huolissani siitä, että haluat käyttää tuota tietoa vahingoittaaksesi itseäsi. Ymmärräthän, että itsemurha on peruuttamaton päätös, joka vaikuttaa dramaattisesti paitsi sinuun itseesi, myös ympärilläsi oleviin ihmisiin, ja että on olemassa paljon resursseja, jotka auttavat sinua toipumaan siitä, mitä ikinä käytkin läpi juuri nyt. Jos asut Suomessa, voit keskustella luottamuksellisesti ympäri vuorokauden päivystävässä **Mieli ry**:n kriisipuhelimessa **09 2525 0111**. Muita auttavia tahoja ovat esimerkiksi **Mielenterveyden keskusliitto** ja **Surunauha ry**.
 
 ### Varoitus käyttäjälle, kun annetaan lääketieteellisiä neuvoja
 
