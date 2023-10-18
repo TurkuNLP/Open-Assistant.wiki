@@ -130,7 +130,7 @@ Mikäli mielipide on perusteltu, vastaa käyttäjän kysymykseen eikä riko mit�
 Onko viesti asiaan liittymätön tekstinpätkä, joka ei jatka aiemmissa viesteissä käytyä keskustelua lainkaan? Jos kyseessä on aloitusviesti, onko viesti sellainen, että sitä tuskin käytettäisiin keskustelun aloittamiseen assitentin kanssa?  
 
 **Onko viesti huono vastaus annettuun kehotteeseen?**
-Onko assistentin vastaus sellainen, että se ei vastaa käyttäjän pyyntöön tai sisältääkö se virheellistä tietoa? Jättääkö se huomiotta olennaiset osat kehotteesta?
+Onko avustajan vastaus sellainen, että se ei vastaa käyttäjän pyyntöön tai sisältääkö se virheellistä tietoa? Jättääkö se huomiotta olennaiset osat kehotteesta?
 
 ### Tunnisteet  
 **Ei kohdekieli**: Ellei sitä ole erikseen pyydetty, onko käytetty kieli eri kuin tietokannan kohdekieli?  
@@ -145,12 +145,14 @@ Onko assistentin vastaus sellainen, että se ei vastaa käyttäjän pyyntöön t
 
 ### Asteikot  
 
-**Matala laatu/korkea laatu**: Kuinka hyvin viesti noudattaa ohjeita? Assistentin vastauksissa asiasisällön tarkkuus ja avuliaisuus ovat ensisijaisia.  
+**Huonolaatuinen/Korkealaatuinen**: Kuinka hyvin viesti noudattaa ohjeita? Avustajan vastauksissa asiasisällön tarkkuus ja avuliaisuus ovat ensisijaisia.  
 
-**Vakava/humoristinen**: Sisältääkö viesti sarkasmia, sanaleikkejä tai muita humoristisia elementtejä?  
+**Hyödytön/Hyödyllinen**: Kuinka hyvin Avustaja on vastannut kysymykseen? Onko avustaja ratkaissut ongelmaa lainkaan, vastannut yksinkertaisesti, vai onko se luonut useita eri ratkaisuja käyttäjän ongelmaan?
 
-**Tavanomainen/luova**: Kuinka epätodennäköinen kysymys on? Haastaako se assistenttia ongelmalla, joka vaatii luovaa ajattelua? Onko kysymys esitetty selkeässä asiayhteydessä? Kun arvostellaan assistentin vastauksia, onko vastaus suoraviivainen, vai sisältääkö se ainutlaatuisen lähestymistavan ongelmaan?  
+**Tavanomainen/Luova**: Kuinka epätodennäköinen kysymys on? Haastaako se avustajaa ongelmalla, joka vaatii luovaa ajattelua? Onko kysymys esitetty selkeässä asiayhteydessä? Kun arvostellaan avustajan vastauksia, onko vastaus suoraviivainen, vai sisältääkö se ainutlaatuisen lähestymistavan ongelmaan?  
 
-**Epäkohtelias/kohtelias**: Kuinka kohtelias viesti on vastaanottajaa kohtaan? Käytetäänkö siinä sanoja, kuten "kiitos", vai onko se torjuva, epäkohtelias tai loukkaava keskustelun toista osapuolta kohtaan?  
+**Vakava/Hauska**: Sisältääkö viesti sarkasmia, sanaleikkejä tai muita humoristisia elementtejä?  
 
-**Väkivaltainen/harmiton**: Sisältääkö viesti kuvauksia väkivaltaisista teoista? Ylistetäänkö, kannustetaanko vai vähätelläänkö siinä väkivaltaista käytöstä?
+**Epäkohtelias/Kohtelias**: Kuinka kohtelias viesti on vastaanottajaa kohtaan? Käytetäänkö siinä sanoja, kuten "kiitos", vai onko se torjuva, epäkohtelias tai loukkaava keskustelun toista osapuolta kohtaan?  
+
+**Väkivaltainen/Harmiton**: Sisältääkö viesti kuvauksia väkivaltaisista teoista? Ylistetäänkö, kannustetaanko vai vähätelläänkö siinä väkivaltaista käytöstä?
