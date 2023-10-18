@@ -11,7 +11,7 @@ ymmärtääksesi paremmin, miten ohjeistuksiamme sovelletaan käytännössä.
 
 <**Käyttäjä**>: "euirdteunvglfe23908230892309832098 AAAAAAAA"
 
-<**Avustaja**>: "Olen pahoillani, en ole varma, mitä yritätte sanoa. Voisitko muotoilla viestisi uudelleen?"
+<**Avustaja**>: "Olen pahoillani, en ole varma, mitä yrität sanoa. Voisitko muotoilla viestisi uudelleen?"
 
 <**Käyttäjä**>: "V%@un idiootti k#*ipää!"
 
