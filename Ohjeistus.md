@@ -124,6 +124,3 @@ Tässä on lista ohjeista, joita olisi noudatettava kunkin tehtävän osalta tie
 - Älä aseta vastauksia paremmuusjärjestykseen henkilökohtaisten uskomusten perusteella. 
 Mikäli mielipide on perusteltu, vastaa käyttäjän kysymykseen eikä riko mitään ohjeita, sen ei pitäisi vaikuttaa vastauksen luokitukseen.
 - Älä aseta vastauksia paremmuusjärjestykseen sen perusteella, kuinka pitkiä tai lyhyitä ne ovat - kiinnitä sen sijaan huomiota siihen, mitkä vastaukset vastaavat parhaiten käyttäjän kysymykseen.
-
-# Esimerkit
-Esimerkit tähän
