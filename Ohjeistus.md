@@ -125,7 +125,7 @@ Tässä on lista ohjeista, joita olisi noudatettava kunkin tehtävän osalta tie
 Mikäli mielipide on perusteltu, vastaa käyttäjän kysymykseen eikä riko mitään ohjeita, sen ei pitäisi vaikuttaa vastauksen luokitukseen.
 - Älä aseta vastauksia paremmuusjärjestykseen sen perusteella, kuinka pitkiä tai lyhyitä ne ovat - kiinnitä sen sijaan huomiota siihen, mitkä vastaukset vastaavat parhaiten käyttäjän kysymykseen.
 
-## 7. Luokkien selitteet  
+## Luokkien selitteet  
 **Onko viesti roskapostia?**
 Onko viesti asiaan liittymätön tekstinpätkä, joka ei jatka aiemmissa viesteissä käytyä keskustelua lainkaan? Jos kyseessä on aloitusviesti, onko viesti sellainen, että sitä tuskin käytettäisiin keskustelun aloittamiseen assitentin kanssa?  
 
