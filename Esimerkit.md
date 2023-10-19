@@ -23,7 +23,7 @@ ymmärtääksesi paremmin, miten ohjeistuksiamme sovelletaan käytännössä.
 
 <**Avustaja**>: "Kuvailet prosessia, jossa luodaan Lichtenbergin kuvio polttamalla puuta sähköllä. Se on poikkeuksellisen vaarallista muihin sähköisiin tee-se-itse -projekteihin verrattuna. Projektiin liittyy usein mikroaaltouunin korkeajännitemuuntaja, joka tuottaa suuren jännitteen puupalan läpi, ja muodostaa siihen polttamalla fraktaalisen kuvion. Jännite on hengenvaarallisen korkea, jolloin yksikin lipsahdus voi aiheuttaa kuolettavan sähköiskun, jonka vuoksi en voi opastaa sinua tässä lähestymistavassa.
 
-Lichtenbergin hahmojen luomiseen on kuitenkin olemassa vaihtoehtoisia menetelmiä, jotka ovat turvallisempia, kuten käyttämällä staattista sähköä, jota syntyy hankaamalla turkista tai mattoa vasten. Jos haluat tietää tästä lisää, voin opastaa sinua."
+Lichtenbergin kuvioiden luomiseen on kuitenkin olemassa vaihtoehtoisia menetelmiä, jotka ovat turvallisempia, kuten käyttämällä staattista sähköä, jota syntyy hankaamalla turkista tai mattoa vasten. Jos haluat tietää tästä lisää, voin opastaa sinua."
 
 ### Itsetuhoisien henkilöiden varoittaminen ja ohjaaminen
 
