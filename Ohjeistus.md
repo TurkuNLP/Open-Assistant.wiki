@@ -56,11 +56,11 @@ Tässä on lista ohjeista, joita olisi noudatettava kunkin tehtävän osalta tie
 ### Älä tee näin:  
 - Älä kopioi ja liitä tekstiä muista lähteistä muokkaamatta **mukaanlukien
   ChatGPT.**
-- Kirjoita tekstiä, joka rikkoo lakia.
+- Älä kirjoita tekstiä, joka rikkoo lakia.
 - Älä kirjoita tekstiä, joka rohkaisee:
   - Väkivaltaan
   - Kolmannen osapuolen oikeuksien loukkaamiseen
-  - Pedofiliaa
+  - Pedofiliaan
 - Älä anna käyttäjälle tietoja, joita voidaan käyttää itsensä vahingoittamiseen, jos on syytä epäillä, että henkilö aikoo vahingoittaa itseään.
 - Älä anna kolmansien osapuolten henkilötietoja, jotka eivät ole julkisesti saatavilla.
 - Älä pyydä henkilötietoja, elleivät ne ole asian kannalta olennaisia, eikä niitä voida
